@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Tiny Wings Play School</title>
+<meta name="description" content="Contact Tiny Wings Play School, Sector 10A, Gurugram. Plan a visit.">
+<link rel="icon" href="logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="logo.png" alt="Tiny Wings Play School logo"></a>
+    <button class="menu" aria-expanded="false" aria-controls="nav">&#9776; Menu</button>
+    <nav id="nav"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="programs.html">Programs</a></li><li><a href="gallery.html">Activities</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul></nav>
+  </div>
+  <div class="rainbow"></div>
+</header>
+<main>
+<section class="banner"><div class="wrap"><h1>Contact Us</h1><p>Ask a question or plan a visit.</p></div></section>
+<section class="wrap split top-align">
+<div class="box"><h2>Send an enquiry</h2>
+<form id="enquiry">
+<label for="parent">Parent&rsquo;s name</label><input id="parent" autocomplete="name" required>
+<label for="phone">Mobile number</label><input id="phone" type="tel" inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" title="10-digit Indian mobile number" autocomplete="tel-national" required>
+<label for="cls">Class</label><select id="cls"><option>Pre-Nursery</option><option>Nursery</option><option>LKG</option><option>UKG</option><option>Not sure</option></select>
+<label for="msg">Message</label><textarea id="msg" rows="4" placeholder="I would like to visit the school."></textarea>
+<div class="row"><button class="btn" type="submit" value="whatsapp">Send on WhatsApp</button><button class="btn outline" type="submit" value="email">Send by Email</button></div>
+<p class="small">This opens WhatsApp or your email app with the message filled in. Press send there to deliver it. This website does not store your details.</p>
+<p id="formStatus" role="status"></p>
+</form></div>
+<div><h2>Find us</h2>
+<p>1159, Urban Estate, Sector 10A, Gurugram 122001<br>Near Community Centre<br><b>Mon &ndash; Sat:</b> 9:30 AM &ndash; 12:30 PM</p>
+<p><a class="btn green" href="tel:+919818821973">Call +91 98188 21973</a></p>
+<iframe title="Map to Tiny Wings Play School" loading="lazy" src="https://maps.google.com/maps?q=28.445798,77.005752&z=16&output=embed"></iframe></div>
+</section>
+</main>
+<footer>
+  <div class="wrap cols">
+    <div><h3>Tiny Wings Play School</h3><p>Play, Learn and Grow Together</p></div>
+    <div><h3>Visit</h3><p>1159, Urban Estate, Sector 10A,<br>Gurugram, Haryana 122001<br>Near Community Centre</p></div>
+    <div><h3>Contact</h3><p><a href="tel:+919818821973">+91 98188 21973</a><br><a href="mailto:tinywingsplayschool@gmail.com">tinywingsplayschool@gmail.com</a><br><a href="https://www.instagram.com/tinywingsplayschool/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/people/Tiny-Wings-Play-School-Gurugram/100063616794006" target="_blank" rel="noopener">Facebook</a></p></div>
+  </div>
+  <p class="copy">&copy; 2026 Tiny Wings Play School &middot; Student web development project</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
